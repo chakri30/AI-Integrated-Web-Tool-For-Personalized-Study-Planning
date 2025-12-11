@@ -16,7 +16,7 @@ import {
 
 // 🔑 Firebase config (from Firebase Console)
 const firebaseConfig = {
-  apiKey: "AIzaSyBiBgAVgffD1mtGBwP90MKBpTA-XWXJDuM",
+  apiKey: "YOUR-API-KEY-HERE",
   authDomain: "sign-in-c985b.firebaseapp.com",
   projectId: "sign-in-c985b",
   storageBucket: "sign-in-c985b.appspot.com",
