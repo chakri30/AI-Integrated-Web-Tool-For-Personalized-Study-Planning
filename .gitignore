@@ -1,0 +1,6 @@
+﻿backend/serviceAccountKey.json
+parser-service/main.py
+*.env
+.env
+node_modules/
+dist/
