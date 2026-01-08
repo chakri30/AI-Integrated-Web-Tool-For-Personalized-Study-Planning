@@ -47,7 +47,7 @@ AI-Integrated-Web-Tool-for-Personalized-Study-Planning_August_2025/
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/your-username/AI-Integrated-Web-Tool-for-Personalized-Study-Planning_August_2025.git
+git clone https://github.com/chakri30/AI-Integrated-Web-Tool-for-Personalized-Study-Planning_August_2025.git
 cd AI-Integrated-Web-Tool-for-Personalized-Study-Planning_August_2025
 ```
 
